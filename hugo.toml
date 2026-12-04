@@ -1,0 +1,50 @@
+baseURL = 'https://leetusik.github.io/'
+locale = 'ko-KR'
+title = '이투식'
+theme = 'PaperMod'
+timeZone = 'Asia/Seoul'
+hasCJKLanguage = true
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  description = '연금과 자산배분, 금융 AI 실전, 투자 일지, 회고와 생각'
+  mainSections = ['pension', 'ai', 'invest', 'retro']
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+
+  [params.homeInfoParams]
+    Title = '이투식'
+    Content = '연금과 자산배분 · 금융 AI 실전 · 투자 일지 · 회고와 생각'
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/leetusik'
+
+  [[params.socialIcons]]
+    name = 'rss'
+    url = 'index.xml'
+
+[menu]
+  [[menu.main]]
+    name = '연금과 자산배분'
+    pageRef = '/pension'
+    weight = 10
+  [[menu.main]]
+    name = '금융 AI 실전'
+    pageRef = '/ai'
+    weight = 20
+  [[menu.main]]
+    name = '투자 일지'
+    pageRef = '/invest'
+    weight = 30
+  [[menu.main]]
+    name = '회고와 생각'
+    pageRef = '/retro'
+    weight = 40
