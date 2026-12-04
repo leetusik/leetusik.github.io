@@ -10,7 +10,7 @@ enableRobotsTXT = true
   pagerSize = 10
 
 [params]
-  description = '연금과 자산배분, 금융 AI 실전, 투자 일지, 회고와 생각'
+  description = '연금과 자산배분, AI와 데이터, 투자 일지, 회고와 생각'
   mainSections = ['pension', 'ai', 'invest', 'retro']
   defaultTheme = 'auto'
   ShowReadingTime = true
@@ -21,7 +21,7 @@ enableRobotsTXT = true
 
   [params.homeInfoParams]
     Title = '이투식'
-    Content = '연금과 자산배분 · 금융 AI 실전 · 투자 일지 · 회고와 생각'
+    Content = '연금과 자산배분 · AI와 데이터 · 투자 일지 · 회고와 생각'
 
   [[params.socialIcons]]
     name = 'github'
@@ -37,7 +37,7 @@ enableRobotsTXT = true
     pageRef = '/pension'
     weight = 10
   [[menu.main]]
-    name = '금융 AI 실전'
+    name = 'AI와 데이터'
     pageRef = '/ai'
     weight = 20
   [[menu.main]]

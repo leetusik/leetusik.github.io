@@ -7,7 +7,7 @@
 | 폴더 | 카테고리 |
 |---|---|
 | `content/pension/` | 연금과 자산배분 |
-| `content/ai/` | 금융 AI 실전 |
+| `content/ai/` | AI와 데이터 |
 | `content/invest/` | 투자 일지 (투자 권유가 아니라는 문구가 템플릿에 들어 있다) |
 | `content/retro/` | 회고와 생각 |
 
